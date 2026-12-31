@@ -1,0 +1,24 @@
+import type { Metadata } from 'next';
+import './globals.css';
+import { Providers } from '@/context/Providers';
+
+export const metadata: Metadata = {
+  title: 'AmanBahaa10 — نظّم وقتك، طوّر مستقبلك',
+  description: 'منصة تعليمية ذكية لتنظيم المذاكرة والمهام والتقدّم الدراسي.',
+};
+
+export default function RootLayout({ children }: { children: React.ReactNode }) {
+  return (
+    <html lang="ar" dir="rtl" suppressHydrationWarning>
+      <head>
+        <link
+          href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Cairo:wght@400;600;700&display=swap"
+          rel="stylesheet"
+        />
+      </head>
+      <body>
+        <Providers>{children}</Providers>
+      </body>
+    </html>
+  );
+}
